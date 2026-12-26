@@ -1,26 +1,26 @@
 # Nathan Ramos
 
-**Desenvolvedor Full Stack Júnior · Dados & Automação**
+**Junior Full Stack Developer · Data & Automation**
 
-Salvador, BA, Brasil · Ciência da Computação — UniJorge (conclusão prevista para junho/2027) · Jovem Aprendiz na Neoenergia Coelba
+Salvador, BA, Brazil · Computer Science — UniJorge (expected June 2027) · Apprentice at Neoenergia Coelba
 
-Atuo com desenvolvimento, dados e automação de processos. Na Neoenergia, automatizei mais de 20 fluxos com Power Automate, com economia estimada de ~4h/dia e redução de incidentes e retrabalho. Também trabalho com Power BI, Python e SQL, e desenvolvo aplicações full stack com Next.js, TypeScript e Node.js.
+I work across development, data and process automation. At Neoenergia, I automated 20+ workflows with Power Automate, saving an estimated ~4h/day and reducing operational incidents and rework. I also work with Power BI, Python and SQL, and build full stack applications with Next.js, TypeScript and Node.js.
 
 ## Stack
 
-- **Desenvolvimento:** Next.js · React · TypeScript · Node.js · PostgreSQL · Prisma · Socket.IO · Supabase
-- **Dados:** Power BI (DAX, ETL, Power Query) · Excel · Python · SQL
-- **Automação:** Power Automate · integrações com APIs e mensageria
+- **Development:** Next.js · React · TypeScript · Node.js · PostgreSQL · Prisma · Socket.IO · Supabase
+- **Data:** Power BI (DAX, ETL, Power Query) · Excel · Python · SQL
+- **Automation:** Power Automate · API and messaging integrations
 
-## Projetos em destaque
+## Featured projects
 
-- **[Sistema_de_Gestao](https://github.com/NathanD3V1/Sistema_de_Gestao)** — gestão de ocorrências em tempo real com Next.js, TypeScript, PostgreSQL/Prisma, Socket.IO e PWA.
-- **[Geminiwork](https://github.com/NathanD3V1/Geminiwork)** — marketplace de lojas e serviços digitais com Next.js, TypeScript e Supabase.
-- **[Streetwear_CNPJOTO](https://github.com/NathanD3V1/Streetwear_CNPJOTO)** — machine learning em Python (Random Forest), API Flask e dashboard Streamlit.
-- **[Transferidor-](https://github.com/NathanD3V1/Transferidor-)** — transferência de playlists entre Spotify e Deezer integrando APIs em Python.
+- **[Sistema_de_Gestao](https://github.com/NathanD3V1/Sistema_de_Gestao)** — real-time incident management system built with Next.js, TypeScript, PostgreSQL/Prisma, Socket.IO and PWA support.
+- **[Geminiwork](https://github.com/NathanD3V1/Geminiwork)** — digital stores and services marketplace built with Next.js, TypeScript and Supabase.
+- **[Streetwear_CNPJOTO](https://github.com/NathanD3V1/Streetwear_CNPJOTO)** — machine learning in Python (Random Forest), Flask API and Streamlit dashboard.
+- **[Transferidor-](https://github.com/NathanD3V1/Transferidor-)** — Spotify to Deezer playlist transfer integrating APIs in Python.
 
-Meu TCC, **PrivacyBrain** (privacidade/LGPD com IA local via Ollama, proxy Node/Express e Supabase com RLS), foi aprovado com nota 9,0.
+My capstone project, **PrivacyBrain** (privacy/LGPD with local AI via Ollama, Node/Express proxy and Supabase with RLS), was approved with a 9.0 grade.
 
-## Contato
+## Contact
 
-[LinkedIn](https://www.linkedin.com/in/nathan-ramos-8291ab265/) · [Portfólio](https://nathand3v1.github.io/Portfolio/) · nathansantos.ramos@outlook.com
+[LinkedIn](https://www.linkedin.com/in/nathan-ramos-8291ab265/) · [Portfolio](https://nathand3v1.github.io/Portfolio/) · nathansantos.ramos@outlook.com
