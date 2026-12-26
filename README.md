@@ -1,4 +1,6 @@
-# Nathan Ramos
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=A97BFF&center=true&vCenter=true&width=650&lines=Hi%2C+I%27m+Nathan+Ramos;Junior+Full+Stack+Developer;Data+%26+Automation" alt="Nathan Ramos" />
+</p>
 
 **Junior Full Stack Developer · Data & Automation**
 
@@ -7,6 +9,10 @@ Salvador, BA, Brazil · Computer Science — UniJorge (expected June 2027) · Ap
 I work across development, data and process automation. At Neoenergia, I automated 20+ workflows with Power Automate, saving an estimated ~4h/day and reducing operational incidents and rework. I also work with Power BI, Python and SQL, and build full stack applications with Next.js, TypeScript and Node.js.
 
 ## Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,nodejs,postgres,supabase,python,git,github" alt="Stack" />
+</p>
 
 - **Development:** Next.js · React · TypeScript · Node.js · PostgreSQL · Prisma · Socket.IO · Supabase
 - **Data:** Power BI (DAX, ETL, Power Query) · Excel · Python · SQL
@@ -24,3 +30,11 @@ My capstone project, **PrivacyBrain** (privacy/LGPD with local AI via Ollama, No
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/nathan-ramos-8291ab265/) · [Portfolio](https://nathand3v1.github.io/Portfolio/) · nathansantos.ramos@outlook.com
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NathanD3V1/NathanD3V1/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NathanD3V1/NathanD3V1/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/NathanD3V1/NathanD3V1/output/github-snake-dark.svg" />
+  </picture>
+</p>
