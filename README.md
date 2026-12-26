@@ -25,7 +25,7 @@ I work across development, data and process automation. At Neoenergia, I automat
 - **[Streetwear_CNPJOTO](https://github.com/NathanD3V1/Streetwear_CNPJOTO)** — machine learning in Python (Random Forest), Flask API and Streamlit dashboard.
 - **[Transferidor-](https://github.com/NathanD3V1/Transferidor-)** — Spotify to Deezer playlist transfer integrating APIs in Python.
 
-My capstone project, **PrivacyBrain** (privacy/LGPD with local AI via Ollama, Node/Express proxy and Supabase with RLS), was approved with a 9.0 grade.
+- **[TCC_PRIVACYBRAIN](https://github.com/NathanD3V1/TCC_PRIVACYBRAIN)** — PrivacyBrain, my capstone project (approved with a 9.0 grade): privacy-by-design proxy that detects and anonymizes sensitive data before it reaches cloud AI, with local AI via Ollama, Node/Express and Supabase RLS.
 
 ## Contact
 
